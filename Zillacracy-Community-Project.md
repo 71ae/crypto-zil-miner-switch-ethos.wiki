@@ -1,5 +1,7 @@
 # Project Description
 
+[Zillacracy Community Project](https://zillacracy.com/portfolio-item/mining-software-for-ethos/)
+
 ## Mining Switcher for ethOS
 
 ethOS is a Linux Distribution adjusted specifically for mining.
